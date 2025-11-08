@@ -1,0 +1,39 @@
+{
+  "name": "@micahgoodman/whiteboard",
+  "version": "1.0.0",
+  "description": "A heterogeneous drag-and-drop whiteboard component for React with multi-module support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "whiteboard",
+    "drag-and-drop",
+    "draggable",
+    "canvas",
+    "cards",
+    "multi-module",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/micahgoodman/whiteboard"
+  }
+}
